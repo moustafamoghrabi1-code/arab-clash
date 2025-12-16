@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<title>لعبة اختيار البلد</title>
+<style>
+body {font-family: Arial; background:#0b3d2e; color:#fff; text-align:center;}
+button {padding:20px 40px; font-size:20px; border:none; border-radius:12px; background:#2ecc71; color:#000; cursor:pointer;}
+#result {margin-top:30px; font-size:28px;}
+</style>
+</head>
+<body>
+<h1>🎮 لعبة البلد</h1>
+<p>اكبس الزر ليطلع بلدك</p>
+<button onclick="pickCountry()">إكبس</button>
+<div id="result"></div>
+
+<script>
+const countries = [
+  '🇱🇧 لبنان','🇸🇦 السعودية','🇪🇬 مصر','🇯🇴 الأردن','🇮🇶 العراق','🇩🇿 الجزائر','🇲🇦 المغرب','🇹🇳 تونس','🇵🇸 فلسطين','🇸🇾 سوريا','🇦🇪 الإمارات'
+];
+function pickCountry(){
+  const c = countries[Math.floor(Math.random()*countries.length)];
+  document.getElementById('result').innerText = c;
+}
+</script>
+</body>
+</html>
